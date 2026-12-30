@@ -1,5 +1,6 @@
 [package]
 name = "llm-toolkit-macros"
+readme = "../../README.md"
 description = "Internal procedural macros for llm-toolkit."
 keywords = ["llm", "ai", "proc-macro"]
 categories = ["development-tools::procedural-macro-helpers"]
